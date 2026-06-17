@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{667E8E9A-A6D4-421B-8816-4236479EA369}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="ABLSystems.Client.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ABLSystems.Server.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="ABLSystems_Client">
+        <MSBuild Projects="ABLSystems.Client.dproj"/>
+    </Target>
+    <Target Name="ABLSystems_Client:Clean">
+        <MSBuild Projects="ABLSystems.Client.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ABLSystems_Client:Make">
+        <MSBuild Projects="ABLSystems.Client.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="ABLSystems_Server">
+        <MSBuild Projects="ABLSystems.Server.dproj"/>
+    </Target>
+    <Target Name="ABLSystems_Server:Clean">
+        <MSBuild Projects="ABLSystems.Server.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ABLSystems_Server:Make">
+        <MSBuild Projects="ABLSystems.Server.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="ABLSystems_Client;ABLSystems_Server"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="ABLSystems_Client:Clean;ABLSystems_Server:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="ABLSystems_Client:Make;ABLSystems_Server:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

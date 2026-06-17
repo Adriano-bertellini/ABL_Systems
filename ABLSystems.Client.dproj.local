@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2023/05/01 07:58:03.000.409,=C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2023/12/05 16:51:15.000.847,=C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/03 10:34:32.000.688,=C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/06/17 10:04:52.000.487,=C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/06/17 10:10:44.000.009,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Unit1.pas=R:\ABL Systems\uFormMain.pas</Transaction>
+    <Transaction>2026/06/17 10:10:44.000.009,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Unit1.dfm=R:\ABL Systems\uFormMain.dfm</Transaction>
+    <Transaction>2026/06/17 10:11:12.000.753,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Project1.dproj=R:\ABL Systems\ABLSystems.dproj</Transaction>
+    <Transaction>2026/06/17 10:12:08.000.854,R:\ABL Systems\ABLSystems.dproj=R:\ABL Systems\ABLSystems_S.dproj</Transaction>
+    <Transaction>2026/06/17 10:12:58.000.880,=R:\ABL Systems\MyServiceImplementation.pas</Transaction>
+    <Transaction>2026/06/17 10:12:58.000.558,=R:\ABL Systems\MyService.pas</Transaction>
+    <Transaction>2026/06/17 10:16:09.000.653,=R:\ABL Systems\MyService1.pas</Transaction>
+    <Transaction>2026/06/17 10:16:09.000.754,=R:\ABL Systems\MyServiceImplementation1.pas</Transaction>
+    <Transaction>2026/06/17 10:17:12.000.600,R:\ABL Systems\ABLSystems_S.dproj=R:\ABL Systems\ABLSystems.dproj</Transaction>
+    <Transaction>2026/06/17 10:22:44.769,R:\ABL Systems\ABLSystems.Server.dproj=R:\ABL Systems\ABLSystems.dproj</Transaction>
+    <Transaction>2026/06/17 10:23:00.082,R:\ABL Systems\ABLSystems.Client.dproj=R:\ABL Systems\ABLSystems.Server.dproj</Transaction>
+    <Transaction>2026/06/17 10:25:46.894,=R:\ABL Systems\View\uFormMain.pas</Transaction>
+  </Transactions>
+</BorlandProject>
