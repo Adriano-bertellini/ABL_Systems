@@ -1,0 +1,9 @@
+unit MyServiceInterface;
+
+interface
+
+uses XData.Service.Common;
+
+implementation
+
+end.

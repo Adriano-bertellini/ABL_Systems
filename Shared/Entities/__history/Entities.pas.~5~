@@ -1,0 +1,17 @@
+unit Entities;
+
+interface
+
+uses Aurelius.Mapping.Attributes;
+
+type
+   [Entity]
+   [AutoMapping]
+   TUsuario = class
+      private
+         FId: integer;
+   end;
+
+implementation
+
+end.

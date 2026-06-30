@@ -1,0 +1,19 @@
+unit Services.Usuario;
+
+interface
+
+uses XData.Service.Common;
+
+type
+   [ServiceContract]
+   IMyService = interface(IInvokable)
+   ['{607B3352-832B-46AA-A47C-EF59AD07B844}']
+      procedure Login();
+   end;
+
+implementation
+
+initialization
+   RegisterServiceType(TypeInfo(IMyService));
+
+end.

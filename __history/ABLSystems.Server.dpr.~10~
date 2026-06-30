@@ -1,0 +1,20 @@
+program ABLSystems.Server;
+
+uses
+  Vcl.Forms,
+  Server in 'Server.pas',
+  ConnectionModule in 'ConnectionModule.pas' {FireDacFirebird3Connection: TDataModule},
+  MainForm in 'MainForm.pas' {fmServer},
+  Usuario.Entities in 'Entities\Usuario.Entities.pas',
+  IUsuario.Service in 'Interface\IUsuario.Service.pas',
+  Usuario.Service in 'Services\Usuario.Service.pas';
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TFireDacFirebird3Connection, FireDacFirebird3Connection);
+  Application.CreateForm(TfmServer, fmServer);
+  Application.Run;
+end.

@@ -1,0 +1,16 @@
+program ABLSystems.Client;
+
+uses
+  Vcl.Forms,
+  uFormMain in 'View\uFormMain.pas' {frmMain},
+  uLogin in 'View\uLogin.pas' {frmLogin},
+  IUsuario.Service in 'Interface\IUsuario.Service.pas';
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TfrmLogin, frmLogin);
+  Application.Run;
+end.

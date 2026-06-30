@@ -1,0 +1,27 @@
+unit Services.Usuario;
+
+interface
+
+uses XData.Service.Common, Entities;
+
+type
+   [ServiceContract]
+   IMyService = interface(IInvokable)
+   ['{607B3352-832B-46AA-A47C-EF59AD07B844}']
+      function buscarUsuario(ID: Integer): TUsuario;
+   end;
+
+implementation
+
+function TMyService.BuscarUsuario(ID: Integer): TUsuario;
+var
+  Manager: TObjectManager;
+begin
+  Manager := TXDataOperationContext.Current.GetManager;
+  Result := Manager.Find<TUsuario>(ID);
+end;
+
+initialization
+   RegisterServiceType(TypeInfo(IMyService));
+
+end.

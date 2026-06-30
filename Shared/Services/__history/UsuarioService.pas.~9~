@@ -1,0 +1,25 @@
+unit UsuarioService;
+
+interface
+
+uses IUsuario.Service, System.Classes, Generics.Collections,
+     XData.Service.Common, Entities, XData.Client;
+
+type
+
+   [ServiceImplementation]
+   TMyService = Class(TInterfacedObject, IMyService)
+      private
+         function buscarUsuario(ID: Integer): TUsuario;
+   End;
+
+implementation
+
+{ TMyService }
+
+function TMyService.buscarUsuario(ID: Integer): TUsuario;
+begin
+
+end;
+
+end.
