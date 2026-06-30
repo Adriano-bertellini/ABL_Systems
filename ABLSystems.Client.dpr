@@ -2,13 +2,14 @@ program ABLSystems.Client;
 
 uses
   Vcl.Forms,
-  uFormMain in 'View\uFormMain.pas' {Form1};
+  uFormMain in 'View\uFormMain.pas' {frmMain},
+  uLogin in 'View\uLogin.pas' {frmLogin};
 
 {$R *.res}
 
 begin
   Application.Initialize;
   Application.MainFormOnTaskbar := True;
-  Application.CreateForm(TForm1, Form1);
+  Application.CreateForm(TfrmLogin, frmLogin);
   Application.Run;
 end.

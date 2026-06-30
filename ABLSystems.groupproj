@@ -9,6 +9,9 @@
         <Projects Include="ABLSystems.Server.dproj">
             <Dependencies/>
         </Projects>
+        <Projects Include="Shared\Shared.dproj">
+            <Dependencies/>
+        </Projects>
     </ItemGroup>
     <ProjectExtensions>
         <Borland.Personality>Default.Personality.12</Borland.Personality>
@@ -35,14 +38,23 @@
     <Target Name="ABLSystems_Server:Make">
         <MSBuild Projects="ABLSystems.Server.dproj" Targets="Make"/>
     </Target>
+    <Target Name="Shared">
+        <MSBuild Projects="Shared\Shared.dproj"/>
+    </Target>
+    <Target Name="Shared:Clean">
+        <MSBuild Projects="Shared\Shared.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Shared:Make">
+        <MSBuild Projects="Shared\Shared.dproj" Targets="Make"/>
+    </Target>
     <Target Name="Build">
-        <CallTarget Targets="ABLSystems_Client;ABLSystems_Server"/>
+        <CallTarget Targets="ABLSystems_Client;ABLSystems_Server;Shared"/>
     </Target>
     <Target Name="Clean">
-        <CallTarget Targets="ABLSystems_Client:Clean;ABLSystems_Server:Clean"/>
+        <CallTarget Targets="ABLSystems_Client:Clean;ABLSystems_Server:Clean;Shared:Clean"/>
     </Target>
     <Target Name="Make">
-        <CallTarget Targets="ABLSystems_Client:Make;ABLSystems_Server:Make"/>
+        <CallTarget Targets="ABLSystems_Client:Make;ABLSystems_Server:Make;Shared:Make"/>
     </Target>
     <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
 </Project>

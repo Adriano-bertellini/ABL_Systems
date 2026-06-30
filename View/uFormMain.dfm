@@ -1,7 +1,7 @@
-object Form1: TForm1
+object frmMain: TfrmMain
   Left = 0
   Top = 0
-  Caption = 'O '
+  Caption = 'Client'
   ClientHeight = 420
   ClientWidth = 606
   Color = clBtnFace

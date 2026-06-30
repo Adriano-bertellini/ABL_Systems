@@ -33,7 +33,7 @@ implementation
 
 {%CLASSGROUP 'Vcl.Controls.TControl'}
 
-uses  
+uses
   XData.Aurelius.ConnectionPool,
   Aurelius.Drivers.Base;
 
@@ -43,7 +43,7 @@ uses
 
 class function TFireDacFirebird3Connection.CreateConnection: IDBConnection;
 begin 
-  Result := FireDacFirebird3Connection.AureliusConnection1.CreateConnection; 
+  Result := FireDacFirebird3Connection.AurConnection.CreateConnection;
 end;
 
 class function TFireDacFirebird3Connection.CreateFactory: IDBConnectionFactory;

@@ -2,8 +2,8 @@ object fmServer: TfmServer
   Left = 0
   Top = 0
   Caption = 'Hello Server'
-  ClientHeight = 124
-  ClientWidth = 398
+  ClientHeight = 126
+  ClientWidth = 408
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
